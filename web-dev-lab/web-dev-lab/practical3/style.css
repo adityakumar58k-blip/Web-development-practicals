@@ -1,0 +1,11 @@
+body { font-family: Verdana, sans-serif; background: #eef3f8; color: #1d2b3a; margin: 0; padding: 24px; }
+h1 { text-align: center; color: #0b4f8a; }
+.courses { display: flex; gap: 20px; justify-content: center; }
+section { width: 30%; background: #fff; border: 2px solid #0b4f8a; border-radius: 8px; margin: 8px 0; padding: 20px; }
+a { color: #0b4f8a; }
+a:hover { color: #c2410c; }
+section:hover { background: #fff7e6; }
+@media (max-width: 700px) {
+  .courses { flex-direction: column; }
+  section { width: auto; }
+}
